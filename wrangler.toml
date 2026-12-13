@@ -2,3 +2,4 @@ name = "tg2"
 main = "worker.js"
 compatibility_date = "2025-09-01"
 workers_dev = true
+# deploy tg2
